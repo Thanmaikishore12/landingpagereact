@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
   return (
@@ -6,9 +7,10 @@ const Navbar = () => {
       <h1 className="logo">ProofReminder</h1>
       <nav>
         <ul className="nav-links">
-          <li><a href="#features">Features</a></li>
-          <li><a href="#how-it-works">How It Works</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><Link to="/">Landing</Link></li>
+          <li><Link to="/features">Features</Link></li>
+          <li><Link to="/how-it-works">How It Works</Link></li>
+          <li><Link to="/contact">Contact</Link></li>
         </ul>
       </nav>
       <button className="btn primary">Get Started</button>
@@ -16,4 +18,4 @@ const Navbar = () => {
   );
 };
 
-export default Navbar;
+export default Navbar;   
